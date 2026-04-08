@@ -1,0 +1,299 @@
+*{
+    overflow-x: hidden;
+    margin: 0px;
+    padding: 0px;
+}
+body{overflow-y: hidden;
+display: block;}
+
+section {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+    
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+
+.sky{
+    position: absolute;
+    width: 100vw;
+    height: 45vh;
+}
+.houses {
+    width: 100vw;
+    position: absolute;
+}
+img {
+    /* width: 200px;  */
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+    .grass {
+        width: 100vw;
+        position: relative;
+        top: 95px;
+        height: 6vh;
+        background-color: rgb(49, 48, 48);
+        border-width: 10px;
+        border-style: solid;
+        border-color: rgb(49, 48, 48);
+        border-image: initial;
+    }
+    .grassh {
+        width: 100vw;
+        position: relative;
+        top: 95px;
+        height: 1.5vh;
+        border: 1px solid rgb(88, 247, 88);
+        background-color: rgb(88, 247, 88);
+    }
+
+    .plane{
+        position: relative;
+        top: -80px;
+        animation: plane 2.3s linear infinite forwards;
+
+    }
+    @keyframes plane {
+        0%{transform: translate(1500px);}
+        100%{transform: translate(-2000px);}
+    }
+    .chopper{
+        position: relative;
+        top: 50px;
+        animation: chopper 4.5s linear infinite forwards;
+    }
+    @keyframes chopper{
+        0%{transform: translate(1450px);
+        } 100%{transform: translate(-550px);}
+     }
+     div{display: block;
+    unicode-bidi: isolate;}
+
+    .road{width: 100vw;
+    position: relative;
+      top: 95px;
+    height: 25vh;}
+    
+    .grass{
+    width: 100vw;
+    position: relative;
+    top: 95px;
+    height: 6vh;
+    border: 10px solid rgb(49, 48, 48);
+    background-color: rgb(49, 48, 48);
+    border-width: 10px;
+    border-style: solid;
+    border-color: rgb(49, 48, 48);
+    border-image: initial;
+    }
+   
+    .road2{
+        width: 100vw;
+        position: relative;
+        height: 25vh;
+        top: 95px;}
+
+    .bike1{
+    position: relative;
+    top: -460px;
+    animation: bike1 4s linear infinite forwards;
+}
+@keyframes bike1 {
+    0% {
+        transform: translate(1450px);
+    }
+    100% {
+        transform: translate(-990px);
+    }
+    
+}
+
+/* img.truck.imageye-selected{width: 200px;} */
+.truck {
+    position: relative;
+    top: -345px;
+    z-index: 10;
+    animation: truck 3s linear infinite forwards;
+}
+* {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+img {
+    overflow-clip-margin: content-box;
+    overflow: clip;}
+@keyframes truck {
+    0% {
+        transform: translate(1450px);
+    }
+    100% {
+        transform: translate(-850px);
+    }
+}
+.taxi {
+    position: relative;
+    top: -425px;
+    animation: taxi 4.8s linear infinite forwards;
+}
+@keyframes taxi {
+    0% {
+        transform: translate(4550px);
+    }
+    100% {
+        transform: translate(-550px);
+    
+    }}
+    .ped {
+        position: relative;
+        width: 150px;
+        z-index: 10;
+        top: -570px;
+        animation: ped 10s linear infinite forwards;
+    }
+    @keyframes ped {
+        0% {
+            transform: translate(-600px);
+        }
+        100% {
+            transform: translate(1200px);
+        }
+        
+    }
+    .ped2 {
+        position: relative;
+        width: 150px;
+        top: -580px;
+        animation: ped2 18s linear infinite forwards;
+    }
+    @keyframes ped2 {
+        0% {
+            transform: translate(1400px);
+        }
+        100% {
+            transform: translate(-800px);
+        }
+    }
+    .way {
+        position: relative;
+        top: -305px;
+        z-index: 10;
+        left: 350px;
+    }
+    .way2 {
+        position: relative;
+        top: -305px;
+        z-index: 10;
+        right: 850px;
+    }
+    .light {
+        position: relative;
+        width: 100px;
+        z-index: 10;
+        top: -340px;
+        left: 120px;
+    }
+    .light2 {
+        position: relative;
+        width: 100px;
+        z-index: 10;
+        top: -340px;
+        left: -290px;
+    }
+    .light3 {
+        position: relative;
+        width: 100px;
+        z-index: 10;
+        top: -560px;
+        left: 830px;
+    }
+    .light4 {
+        position: relative;
+        width: 100px;
+        z-index: 10;
+        top: -560px;
+        left: 400px;
+    }
+    .light5 {
+        position: relative;
+        width: 100px;
+        z-index: 10;
+        top: -560px;
+        right: 60px;
+    }
+    .bicycle {
+        position: relative;
+        width: 120px;
+        z-index: 10;
+        top: -355px;
+        animation: bicycle 8.5s linear infinite forwards;
+    }
+    @keyframes bicycle {
+        0% {
+            transform: translate(-700px);
+        }
+        100% {
+            transform: translate(1500px);
+        }
+    }
+    .sports {
+        position: relative;
+        width: 200px;
+        top: -455px;
+        animation: bicycle 2s linear infinite forwards;
+    }
+    .sports {color: red;}
+    
+.tax {
+    position: relative;
+    width: 200px;
+    top: -335px;
+    animation: bicycle 3s linear infinite forwards;
+}
+.trucky {
+    position: relative;
+    width: 200px;
+    top: -310px;
+    animation: trucky 6.5s linear infinite forwards;
+}
+@keyframes trucky {
+    0% {
+        transform: translate(-950px);
+    }
+    100% {
+        transform: translate(1400px);
+    }
+}
+.bird {
+    position: relative;
+    width: 500px;
+    /* border: 2px solid firebrick; */
+    top: -1000px;
+    left: 100px;
+}
+.bird2 {
+    position: relative;
+    width: 200px;
+    /* border: 2px solid firebrick; */
+    top: -920px;
+    right: 900px;
+}
+audio {
+    position: absolute;
+    z-index: 10;
+}
+audio:not([controls]) {
+    display: none !important;
+}
+audio {
+    width: 300px;
+    height: 54px;}
+
+        
+    
